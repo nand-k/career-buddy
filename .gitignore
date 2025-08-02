@@ -1,0 +1,27 @@
+# Python virtual environments
+venv/
+.env
+.env.*
+
+# Node modules
+frontend/node_modules/
+frontend/package-lock.json
+
+
+# Pycache
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_StoreS
+
+# Logs
+*.log
+
+# VSCode settings (optional)
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
